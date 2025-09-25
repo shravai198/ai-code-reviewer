@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Code Reviewer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fas fa-code"></i> AI Code Reviewer</h1>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="code-input-container">
+                <textarea id="codeInput" placeholder="Paste your code here...\nExample:\nfunction example() {\n    // Your code here\n}"></textarea>
+                <div class="language-selector">
+                    <select id="languageSelect">
+                        <option value="javascript">JavaScript</option>
+                        <option value="python">Python</option>
+                        <option value="java">Java</option>
+                        <option value="cpp">C++</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+            </div>
+
+            <button onclick="reviewCode()" aria-label="Review Code">
+                <i class="fas fa-magnifying-glass"></i> Review Code
+            </button>
+
+            <section class="review-section">
+                <h2><i class="fas fa-clipboard-check"></i> Review Results</h2>
+                <div id="result"></div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Powered by AI • Get instant code reviews and suggestions</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', initCodeEditor);
+    </script>
+</body>
+</html>
